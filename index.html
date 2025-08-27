@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HTML & CSS — Basics to Advanced (Live Project) | $60</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f8fafc;
+      --primary:#2563eb;
+      --secondary:#06b6d4;
+      --dark:#0f172a;
+      --muted:#475569;
+      --card:#ffffff;
+      --radius:18px;
+      --shadow:0 8px 24px rgba(0,0,0,.08);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Poppins, sans-serif;
+      background:linear-gradient(180deg,#eff6ff 0%,#f8fafc 100%);
+      color:var(--dark);
+    }
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:1100px;margin:0 auto;padding:32px}
+
+    /* Hero Section */
+    .hero{
+      background:linear-gradient(135deg,var(--primary),var(--secondary));
+      border-radius:var(--radius);
+      padding:40px;
+      color:white;
+      box-shadow:var(--shadow);
+      position:relative;
+      overflow:hidden;
+    }
+    .hero:before{
+      content:"";
+      position:absolute;
+      top:-50px;left:-50px;
+      width:180px;height:180px;
+      background:rgba(255,255,255,0.1);
+      border-radius:50%;
+    }
+    .hero h1{font-size:clamp(28px,4vw,48px);margin:0;font-weight:900;line-height:1.1}
+    .hero p{margin-top:12px;max-width:60ch;font-size:1.1rem;}
+    .cta{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
+    .btn{padding:14px 22px;border:none;border-radius:12px;font-size:15px;font-weight:700;cursor:pointer;transition:.25s}
+    .btn.primary{background:white;color:var(--primary);box-shadow:var(--shadow)}
+    .btn.primary:hover{background:#f1f5f9}
+    .btn.secondary{background:transparent;color:white;border:2px solid white}
+    .btn.secondary:hover{background:rgba(255,255,255,0.1)}
+
+    /* Features */
+    .features{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+    .chip{background:white;color:var(--primary);padding:8px 14px;border-radius:999px;font-weight:600;font-size:14px;box-shadow:0 4px 10px rgba(0,0,0,0.08)}
+
+    /* Price Card */
+    .price-card{margin-top:32px;background:var(--card);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+    .price{font-size:42px;font-weight:900;color:var(--primary)}
+    .list{margin:14px 0 0;padding-left:20px;color:var(--muted)}
+    .list li{margin-bottom:6px}
+
+    /* Tabs */
+    .tabs{margin-top:32px}
+    .tab-head{display:flex;flex-wrap:wrap;gap:6px}
+    .tab-btn{flex:1;padding:12px;border:none;cursor:pointer;font-weight:600;border-radius:10px;background:#e2e8f0;color:var(--muted);transition:.2s}
+    .tab-btn.active{background:var(--primary);color:white}
+    .panel{display:none;margin-top:18px}
+    .panel.active{display:block}
+    .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+    .card{background:white;border-radius:14px;padding:18px;box-shadow:var(--shadow)}
+    .card h4{margin-top:0;color:var(--primary)}
+
+    /* Accordion */
+    .accordion{margin-top:12px}
+    .acc-item{margin-bottom:12px;border:1px solid #e2e8f0;border-radius:12px;overflow:hidden}
+    .acc-head{width:100%;background:#f1f5f9;border:none;padding:12px 16px;cursor:pointer;font-weight:600;text-align:left;display:flex;justify-content:space-between;align-items:center}
+    .acc-body{padding:14px 16px;display:none;color:var(--muted)}
+    .acc-item.open .acc-body{display:block}
+
+    /* Footer */
+    .footer{margin-top:36px;padding:18px;border-top:1px solid #e2e8f0;text-align:center;color:var(--muted)}
+    .copy{cursor:pointer;color:var(--primary);font-weight:600}
+
+    @media(max-width:768px){
+      .hero{padding:24px}
+      .btn{flex:1}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <h1>Master HTML & CSS — Basics to Advanced</h1>
+      <p>Learn from scratch with project‑based lessons, recorded sessions, and practical earning strategies. Build a real live project and start earning with your skills.</p>
+      <div class="cta">
+        <a href="mailto:binteadeel4@gmail.com?subject=Enroll%20—%20HTML%20%26%20CSS%20Course%20($60)" class="btn primary">Enroll Now — $60</a>
+        <button class="btn secondary" id="earnBtn">See Earning Paths</button>
+      </div>
+      <div class="features">
+        <div class="chip">📅 Fixed Class Time</div>
+        <div class="chip">🎥 Recorded Sessions</div>
+        <div class="chip">🧩 Project Based</div>
+        <div class="chip">📘 Detailed Learning</div>
+        <div class="chip">💸 Learn to Earn</div>
+      </div>
+    </section>
+
+    <div class="price-card">
+      <h3>What You Get</h3>
+      <ul class="list">
+        <li>Basics ➜ Advanced HTML & CSS</li>
+        <li>Responsive layouts (Flexbox & Grid)</li>
+        <li>One complete live project</li>
+        <li>Assignments + Feedback</li>
+        <li>Recorded sessions for revision</li>
+        <li>Tips to start earning</li>
+      </ul>
+      <p class="price">$60</p>
+      <small>One‑time fee • No hidden charges</small>
+    </div>
+
+    <div class="tabs">
+      <div class="tab-head">
+        <button class="tab-btn active" data-tab="t1">Basics</button>
+        <button class="tab-btn" data-tab="t2">Advanced</button>
+        <button class="tab-btn" data-tab="t3">Live Project</button>
+        <button class="tab-btn" data-tab="t4">Outline</button>
+        <button class="tab-btn" data-tab="t5">FAQs</button>
+      </div>
+
+      <div id="t1" class="panel active">
+        <div class="grid">
+          <div class="card"><h4>HTML Foundations</h4><ul class="list"><li>Structure & tags</li><li>Forms & tables</li><li>Semantic markup</li></ul></div>
+          <div class="card"><h4>CSS Basics</h4><ul class="list"><li>Selectors & Box model</li><li>Colors & fonts</li><li>Positioning</li></ul></div>
+          <div class="card"><h4>Responsive Start</h4><ul class="list"><li>Media queries</li><li>Intro to Flexbox</li><li>Mobile first</li></ul></div>
+        </div>
+      </div>
+
+      <div id="t2" class="panel">
+        <div class="grid">
+          <div class="card"><h4>Modern Layouts</h4><ul class="list"><li>Flexbox deep dive</li><li>CSS Grid</li><li>Container queries</li></ul></div>
+          <div class="card"><h4>Components</h4><ul class="list"><li>Buttons, cards</li><li>Navbars</li><li>Transitions</li></ul></div>
+          <div class="card"><h4>Best Practices</h4><ul class="list"><li>Accessibility</li><li>Performance</li><li>Clean structure</li></ul></div>
+        </div>
+      </div>
+
+      <div id="t3" class="panel">
+        <div class="grid">
+          <div class="card"><h4>Project Goal</h4><p>Build a complete responsive website (portfolio/landing page).</p></div>
+          <div class="card"><h4>Process</h4><ul class="list"><li>Wireframe ➜ Layout ➜ Components</li><li>Responsive breakpoints</li><li>Animations & polish</li></ul></div>
+          <div class="card"><h4>Deliverables</h4><ul class="list"><li>Live website</li><li>Source code</li><li>Video walkthrough</li></ul></div>
+        </div>
+      </div>
+
+      <div id="t4" class="panel">
+        <div class="accordion">
+          <div class="acc-item open">
+            <button class="acc-head">Course Outline <span>▼</span></button>
+            <div class="acc-body">
+              <ul class="list">
+                <li>Phase 1 — Getting Started with HTML</li>
+                <li>Phase 2 — CSS Fundamentals</li>
+                <li>Phase 3 — Responsive Design</li>
+                <li>Phase 4 — Components & Utilities</li>
+                <li>Phase 5 — Live Project Build</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="t5" class="panel">
+        <div class="accordion">
+          <div class="acc-item"><button class="acc-head">Is the price fixed? <span>+</span></button><div class="acc-body">Yes, only $60 (one‑time).</div></div>
+          <div class="acc-item"><button class="acc-head">Are classes recorded? <span>+</span></button><div class="acc-body">Yes, you’ll get all recordings.</div></div>
+          <div class="acc-item"><button class="acc-head">Do we build real projects? <span>+</span></button><div class="acc-body">Yes, one complete responsive project.</div></div>
+          <div class="acc-item"><button class="acc-head">Will you show earning methods? <span>+</span></button><div class="acc-body">Yes, freelance & local opportunities.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>📧 Email: <span class="copy" id="copyEmail">binteadeel4@gmail.com</span></p>
+    </div>
+  </div>
+
+  <script>
+    // Tabs
+    document.querySelectorAll('.tab-btn').forEach(btn=>{
+      btn.addEventListener('click',()=>{
+        document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+        document.getElementById(btn.dataset.tab).classList.add('active');
+      });
+    });
+
+    // Accordion
+    document.querySelectorAll('.acc-head').forEach(h=>{
+      h.addEventListener('click',()=>{
+        const item=h.parentElement;
+        item.classList.toggle('open');
+        h.querySelector('span').textContent=item.classList.contains('open')?'▼':'+';
+      });
+    });
+
+    // Copy email
+    document.getElementById('copyEmail').addEventListener('click',()=>{
+      navigator.clipboard.writeText('binteadeel4@gmail.com');
+      alert('Email copied!');
+    });
+
+    // Earning paths modal
+    document.getElementById('earnBtn').addEventListener('click',()=>{
+      const wrap=document.createElement('div');
+      wrap.style.position='fixed';wrap.style.inset='0';wrap.style.background='rgba(0,0,0,.6)';wrap.style.display='grid';wrap.style.placeItems='center';wrap.style.zIndex=1000;
+      const modal=document.createElement('div');
+      modal.style.background='white';modal.style.padding='24px';modal.style.borderRadius='16px';modal.style.maxWidth='700px';modal.style.boxShadow='var(--shadow)';
+      modal.innerHTML=`<h3 style="margin-top:0;color:var(--primary)">Earning Paths</h3>
+        <ul class='list'><li>Freelance gigs (landing pages, fixes)</li><li>Local clients (restaurant, clinic sites)</li><li>Sell templates & UI kits</li></ul>
+        <button class='btn primary' id='closeEarn'>Close</button>`;
+      wrap.appendChild(modal);
+      document.body.appendChild(wrap);
+      document.getElementById('closeEarn').addEventListener('click',()=>wrap.remove());
+      wrap.addEventListener('click',e=>{if(e.target===wrap)wrap.remove()});
+    });
+  </script>
+</body>
+</html>
